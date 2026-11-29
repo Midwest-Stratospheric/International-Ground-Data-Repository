@@ -1,0 +1,13 @@
+{
+  "snapshot_date": "2026-11-29",
+  "station_id": "MSDS-GMC800-CASEY",
+  "source": "GQ GMC-800 fixed station, Casey IL",
+  "window_start_local": "2026-11-06T20:38:00",
+  "window_end_local": "2026-11-29T11:53:00",
+  "observation_count": 32596,
+  "cpm_mean": 15.01,
+  "cpm_min": 2.0,
+  "cpm_max": 32.0,
+  "usv_h_mean": 0.0975,
+  "notes": "Next ingest after 2026-10-31. Device memory starts 2026-11-06 20:38 local. Full package in UOGW layers/ground/casey/gmc-800/."
+}
