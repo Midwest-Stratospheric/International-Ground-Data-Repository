@@ -1,12 +1,12 @@
 {
   "schema": "igdr.health_report.v1",
-  "date_utc": "2026-12-02",
-  "generated_at_utc": "2026-12-02T14:57:54Z",
+  "date_utc": "2026-12-03",
+  "generated_at_utc": "2026-12-03T14:51:36Z",
   "ok": false,
   "critical_fail": true,
   "status": "missing",
   "reasons": [
-    "no snapshots/2026-12-02/index.json (and no acceptable yesterday)"
+    "no snapshots/2026-12-03/index.json (and no acceptable yesterday)"
   ],
   "checked_snapshot": null,
   "redispatch_workflow": "daily-snapshot.yml",
