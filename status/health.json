@@ -1,12 +1,12 @@
 {
   "schema": "igdr.health_report.v1",
-  "date_utc": "2026-12-06",
-  "generated_at_utc": "2026-12-06T23:59:33Z",
+  "date_utc": "2026-12-08",
+  "generated_at_utc": "2026-12-08T01:41:59Z",
   "ok": true,
   "critical_fail": false,
   "status": "ok",
   "reasons": [],
-  "checked_snapshot": "2026-12-06",
+  "checked_snapshot": "2026-12-07",
   "redispatch_workflow": "daily-snapshot.yml",
   "alert_pr_branch": "ops/igdr-health-alert",
   "curator": "Midwest Stratospheric Data Systems"
