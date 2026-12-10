@@ -1,7 +1,7 @@
 {
   "schema": "igdr.health_report.v1",
   "date_utc": "2026-12-10",
-  "generated_at_utc": "2026-12-10T02:44:02Z",
+  "generated_at_utc": "2026-12-10T07:25:54Z",
   "ok": true,
   "critical_fail": false,
   "status": "ok",
