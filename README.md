@@ -1,13 +1,13 @@
 # International Ground Data Repository (IGDR)
 
-**Maintained by [Aerostratospheric](https://www.midwestsds.com)**  
+**Maintained by [Aerostratospheric](https://www.aerostratospheric.com)**  
 GitHub: [Midwest-Stratospheric](https://github.com/Midwest-Stratospheric)
 
 ## Operation Canis Major
 
-<img src="https://www.midwestsds.com/images/operation-canis-major-patch.png" alt="Operation Canis Major patch" width="120" align="right">
+<img src="https://www.aerostratospheric.com/images/operation-canis-major-patch.png" alt="Operation Canis Major patch" width="120" align="right">
 
-This project is part of [Operation Canis Major](https://www.midwestsds.com/operation-canis-major.html), often called Project Canis: Aerostratospheric's mission objective to provide open stratospheric and atmospheric research and data, unrestricted, to the public. Learn more: https://www.midwestsds.com/operation-canis-major.html
+This project is part of [Operation Canis Major](https://www.aerostratospheric.com/operation-canis-major.html), often called Project Canis: Aerostratospheric's mission objective to provide open stratospheric and atmospheric research and data, unrestricted, to the public. Learn more: https://www.aerostratospheric.com/operation-canis-major.html
 
 ## Purpose
 
@@ -85,14 +85,14 @@ Repository content (indexes, documentation, curated snapshots) is released under
 
 ## Collaboration
 
-IGDR feeds the ground layer of UOGW and the radiation panel on xDataHub, our public open atmospheric data dashboard: https://www.midwestsds.com/msds-data-hub.html. Station operators and researchers who want to pair their own ground or radiation series with ours, or help check these snapshots, are welcome to reach out about data collaboration: email space@aerostratospheric.com or book a 15 minute intro at https://calendly.com/aerostratospheric/15min
+IGDR feeds the ground layer of UOGW and the radiation panel on xDataHub, our public open atmospheric data dashboard: https://www.aerostratospheric.com/msds-data-hub.html. Station operators and researchers who want to pair their own ground or radiation series with ours, or help check these snapshots, are welcome to reach out about data collaboration: email space@aerostratospheric.com or book a 15 minute intro at https://calendly.com/aerostratospheric/15min
 
 ## Contact
 
 Aerostratospheric  
 Casey, Illinois, USA  
 launchcontrol@midwestsds.com  
-https://www.midwestsds.com
+https://www.aerostratospheric.com
 
 ---
 *Building an open stratospheric data commons, one day at a time.*
